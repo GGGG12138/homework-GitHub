@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="drink_soda.vcxproj" Id="6cfe981e-c8f3-4003-ad3a-ecf7cf30ee53" />
+</Solution>

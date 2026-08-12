@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="is_prime_jugde.vcxproj" Id="5ea692a5-d370-4fd8-8886-87a8cd4a3fa0" />
+</Solution>

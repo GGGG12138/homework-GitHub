@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="DigitSum.vcxproj" Id="4fe5c96d-b731-497e-8401-d5799ca94f7c" />
+</Solution>

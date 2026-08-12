@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Left_Rotation.vcxproj" Id="f5d6f0aa-6d4e-488f-b4ae-9caf0ae4676b" />
+</Solution>

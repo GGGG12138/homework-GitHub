@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="nine_nine_table.vcxproj" Id="62c35b93-f6e1-42a6-a8c6-be3552aef1c3" />
+</Solution>
